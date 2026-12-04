@@ -1,4 +1,4 @@
-# Aula 3: Branches e Desenvolvimento Paralelo
+# Aula 2: Branches e Desenvolvimento Paralelo
 
 ## Git e GitHub na Prática
 
