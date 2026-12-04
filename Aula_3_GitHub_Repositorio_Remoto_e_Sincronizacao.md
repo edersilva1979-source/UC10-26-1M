@@ -1,4 +1,4 @@
-# Aula 2: GitHub, Repositório Remoto e Sincronização
+# Aula 3: GitHub, Repositório Remoto e Sincronização
 
 ## Git e GitHub na Prática
 
