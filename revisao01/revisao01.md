@@ -116,7 +116,7 @@ A branch `develop` será a base para a criação das duas funcionalidades do sis
 1. Confirme que você está na branch `develop`.
 2. Crie uma branch chamada `feature/Cadastro` a partir dela.
 3. Acesse a nova branch.
-4. Crie o arquivo `produto.html` na raiz do projeto.
+4. Crie o arquivo `produto.html` nesta Branch.
 5. Copie o código HTML abaixo.
 6. Abra a página no navegador e confira o formulário.
 
@@ -229,7 +229,7 @@ A branch `develop` será a base para a criação das duas funcionalidades do sis
 2. Observe que o arquivo `produto.html` não está presente nessa branch.
 3. Crie uma nova branch chamada `feature/vendas` a partir da `develop`.
 4. Acesse a branch `feature/vendas`.
-5. Crie o arquivo `vendas.html` na raiz do projeto.
+5. Crie o arquivo `vendas.html` nesta Branch.
 6. Copie o código HTML fornecido abaixo.
 7. Abra a página no navegador e teste os campos.
 
