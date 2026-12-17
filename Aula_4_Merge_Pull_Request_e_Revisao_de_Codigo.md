@@ -2,9 +2,6 @@
 
 ## Git e GitHub na Prática
 
-### Carga horária
-
-4 horas
 
 ### Tema da aula
 
