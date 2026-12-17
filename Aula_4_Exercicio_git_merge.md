@@ -28,6 +28,12 @@ No Git Bash, dentro da pasta `aula_merge`, vamos executar:
 git init
 ```
 
+No Git Bash, dentro da pasta `aula_merge`, vamos executar:
+
+```bash
+git branch -M main
+```
+
 Para verificar se estamos em um repositório Git:
 
 ```bash
