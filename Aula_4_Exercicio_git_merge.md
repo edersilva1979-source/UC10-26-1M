@@ -22,7 +22,7 @@ Se o comando `code .` não estiver disponível, podemos abrir o VS Code e seleci
 
 ## Etapa 2. Inicializar o Git
 
-No terminal, dentro da pasta `aula_merge`, vamos executar:
+No Git Bash, dentro da pasta `aula_merge`, vamos executar:
 
 ```bash
 git init
