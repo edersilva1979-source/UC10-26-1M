@@ -1,6 +1,6 @@
 # Exercício 2: Git, GitHub, Push e Pull Request
 
-**Turma:** 261N  
+**Turma:** 261M  
 **Tema:** Controle de versões, branches, repositório remoto e Pull Requests  
 **Ferramentas:** Git Bash, Visual Studio Code, navegador e GitHub
 
@@ -173,7 +173,7 @@ git commit -m "Adiciona pagina de orientacoes para correcao do cadastro"
 Vamos acessar [https://github.com](https://github.com), entrar em nossa conta e seguir os passos:
 
 1. Clicar em **New repository** (Novo repositório).
-2. Digitar exatamente o nome **pull_request_261n**.
+2. Digitar exatamente o nome **pull_request_261m**.
 3. Escolher a visibilidade **Public**, conforme a orientação do professor.
 4. **Não** marcar as opções de criação de README, `.gitignore` ou licença, pois já temos um projeto local.
 5. Clicar em **Create repository**.
@@ -191,7 +191,7 @@ Substituímos `SEU_USUARIO` pelo nosso usuário real do GitHub.
 Voltamos ao terminal do VS Code e executamos:
 
 ```bash
-git remote add origin https://github.com/SEU_USUARIO/pull_request_261n.git
+git remote add origin https://github.com/SEU_USUARIO/pull_request_261m.git
 git remote -v
 ```
 
@@ -228,7 +228,7 @@ No navegador, acessamos o repositório e verificamos se as quatro branches estã
 
 No GitHub, vamos integrar o formulário de cadastro à branch de desenvolvimento:
 
-1. Abrir o repositório **pull_request_261n**.
+1. Abrir o repositório **pull_request_261m**.
 2. Acessar a aba **Pull requests** e clicar em **New pull request**.
 3. Definir **base: develop** e **compare: feature/cadastro**.
 4. Conferir se a alteração apresentada é a criação de `Cadastro.html`.
