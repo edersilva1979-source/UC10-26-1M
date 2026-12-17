@@ -251,41 +251,7 @@ Para acompanhar esta aula, você deverá conhecer:
 
 9. Permissão para criar e revisar Pull Requests no repositório.
 
-## 6. Organização das quatro horas
 
-### Primeiro momento: 25 minutos
-
-Revisão das branches criadas na Aula 3.
-
-### Segundo momento: 35 minutos
-
-Explicação sobre merge, branch de origem e branch de destino.
-
-### Terceiro momento: 35 minutos
-
-Prática guiada de merge local.
-
-### Quarto momento: 30 minutos
-
-Introdução ao Pull Request e ao GitHub Flow.
-
-### Intervalo: 15 minutos
-
-### Quinto momento: 45 minutos
-
-Criação de Pull Request no projeto da turma.
-
-### Sexto momento: 35 minutos
-
-Revisão, comentários, solicitação de mudanças e aprovação.
-
-### Sétimo momento: 20 minutos
-
-Merge pelo GitHub, exclusão da branch e atualização local.
-
-### Oitavo momento: 15 minutos
-
-Exercícios, desafios e encerramento.
 
 # Parte 1: Revisão das branches
 
